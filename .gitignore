@@ -1,0 +1,15 @@
+# Ignore model files
+*.pt
+
+# Ignore compressed datasets
+*.tar.gz
+*.zip
+
+# Ignore dataset folders
+dataset/
+backend/cifar_data/
+backend/models/
+
+# Python cache
+__pycache__/
+*.pyc
